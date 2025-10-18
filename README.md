@@ -1,4 +1,4 @@
-The Diff Match and Patch libraries offer robust algorithms to perform the
+ The Diff Match and Patch libraries offer robust algorithms to perform the
 operations required for synchronizing plain text.
 
 1. Diff:
